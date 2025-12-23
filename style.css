@@ -78,7 +78,7 @@ body {
   );
   border-radius: 50%;
   z-index: -1;
-  animation: shape-bg linear infinite 6s;
+  animation: shape-bg linear infinite 7s;
 }
 
 .input__field {
@@ -136,4 +136,14 @@ body {
 
 .input__field:focus ~ .input__icon {
   color: var(--first-color);
+}
+
+/* Animation */
+@keyframes shape-bg {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
